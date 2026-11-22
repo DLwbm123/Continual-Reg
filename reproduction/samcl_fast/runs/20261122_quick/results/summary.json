@@ -1,0 +1,20 @@
+{
+  "method": "samcl",
+  "budget": "quick",
+  "synthetic": false,
+  "model": "pinned Continual-Reg LKUNet",
+  "input_size": [
+    112,
+    96,
+    112
+  ],
+  "batch_size": 4,
+  "global_steps": 4000,
+  "elapsed_seconds": 8179.784675836563,
+  "peak_vram_mb": 15099.02001953125,
+  "matrix_rows": 4,
+  "status": "complete",
+  "full_budget_global_steps": 4000,
+  "stop_after_global_step": 4000,
+  "geometry_protocol": "native_v4"
+}

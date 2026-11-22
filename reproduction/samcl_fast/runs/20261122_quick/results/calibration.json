@@ -1,0 +1,30 @@
+{
+  "layout": "channels_last_3d",
+  "calibration": {
+    "contiguous": {
+      "oasis": 2.474053820129484,
+      "ctct": 2.8602683353237808,
+      "nlst": 2.2739409478381276,
+      "mrct": 2.2447708449326456
+    },
+    "channels_last_3d": {
+      "oasis": 2.2851745137013495,
+      "ctct": 2.24501207889989,
+      "nlst": 1.7794572180137038,
+      "mrct": 1.7214675480499864
+    }
+  },
+  "parity_passed": true,
+  "timings": {
+    "oasis": 2.2851745137013495,
+    "ctct": 2.24501207889989,
+    "nlst": 1.7794572180137038,
+    "mrct": 1.7214675480499864
+  },
+  "full_estimate_s": 89542.22494531423,
+  "remaining_s": 85902.13208603859,
+  "budget": "quick",
+  "bytes_after_prep": 18177183744,
+  "retained_bytes": 18177183744,
+  "raw_nlst_staged": true
+}

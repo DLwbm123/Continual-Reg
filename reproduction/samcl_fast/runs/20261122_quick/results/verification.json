@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "dice_tolerance": 0.0001,
+  "tre_tolerance_mm": 0.001,
+  "checkpoint_bytes": 5881379011,
+  "comparisons": {
+    "oasis": {
+      "original": 0.5860515224933625,
+      "latest_checkpoint": 0.5860511684417724,
+      "absolute_difference": 3.5405159004575637e-07,
+      "tolerance": 0.0001
+    },
+    "ctct": {
+      "original": 0.31788325707117715,
+      "latest_checkpoint": 0.3178833484649658,
+      "absolute_difference": 9.139378864819747e-08,
+      "tolerance": 0.0001
+    },
+    "nlst": {
+      "original": 7.402317410423642,
+      "latest_checkpoint": 7.402321179707845,
+      "absolute_difference": 3.7692842029812823e-06,
+      "tolerance": 0.001
+    },
+    "mrct": {
+      "original": 0.4887886643409729,
+      "latest_checkpoint": 0.488788440823555,
+      "absolute_difference": 2.2351741790771484e-07,
+      "tolerance": 0.0001
+    }
+  }
+}
